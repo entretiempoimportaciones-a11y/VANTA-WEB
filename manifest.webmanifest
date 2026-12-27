@@ -1,0 +1,2 @@
+{"name":"Vanta","short_name":"Vanta","lang":"es-UY","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#0a0b0c","theme_color":"#0a0b0c",
+"icons":[{"src":"icono-192.png","sizes":"192x192","type":"image/png"},{"src":"icono-512.png","sizes":"512x512","type":"image/png"},{"src":"icono-mascara.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
