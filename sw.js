@@ -1,5 +1,5 @@
 // Guarda la app en el celular para abrirla sin señal. Con señal, busca siempre la última versión.
-const V='vanta-44a997dacc',F='vanta-letra',A=['./','manifest.webmanifest','videos.js','icono-192.png','icono-iphone.png'];
+const V='vanta-72dba5f4cb',F='vanta-letra',A=['./','manifest.webmanifest','icono-192.png','icono-iphone.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(A.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(k=>k.startsWith('vanta-')&&k!==V&&k!==F).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const q=e.request,u=new URL(q.url);if(q.method!=='GET')return;
